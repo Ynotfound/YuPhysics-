@@ -1,0 +1,325 @@
+{
+  "scope": [
+    "Feynman_Period_Research",
+    "feynman_period"
+  ],
+  "file_count": 1712,
+  "archives": [
+    {
+      "name": "library-research-001.zip",
+      "size": 26100,
+      "sha256": "ba46bdffbd37b0b5f9f05072283c7e568741e0767e34efddbb457096ff566869",
+      "entries": 3
+    },
+    {
+      "name": "library-research-002.zip",
+      "size": 41124123,
+      "sha256": "2ed685aa79f2ea8902df4892ac92e6c03e18b17646071e909659843a94786983",
+      "entries": 1,
+      "parts": [
+        "library-research-002.zip.part-001",
+        "library-research-002.zip.part-002",
+        "library-research-002.zip.part-003",
+        "library-research-002.zip.part-004",
+        "library-research-002.zip.part-005",
+        "library-research-002.zip.part-006",
+        "library-research-002.zip.part-007"
+      ]
+    },
+    {
+      "name": "library-research-003.zip",
+      "size": 2974448,
+      "sha256": "692f8e4358da3b3803a31489f8daaff836bb21f4bc94dbbb8c5807893ba30657",
+      "entries": 157
+    },
+    {
+      "name": "library-research-004.zip",
+      "size": 3155436,
+      "sha256": "88f05640003623aa7149bf52a1ecda990ae217749c6fb463206d4972153112c0",
+      "entries": 220
+    },
+    {
+      "name": "library-research-005.zip",
+      "size": 3065119,
+      "sha256": "3cec38d2ff5f04e8d548e8d1052a187039d53c410555b6179cd76bb4c5657a1d",
+      "entries": 279
+    },
+    {
+      "name": "library-research-006.zip",
+      "size": 3579788,
+      "sha256": "51050e35ba0242be81c47c2c970738c8bc2d521e812ac95b07d0a645fdc5008c",
+      "entries": 205
+    },
+    {
+      "name": "library-research-007.zip",
+      "size": 3708029,
+      "sha256": "56095b9114966a5a54781fa9fae5232d6afdff7349752c19f2369072c300a181",
+      "entries": 140
+    },
+    {
+      "name": "library-research-008.zip",
+      "size": 2951683,
+      "sha256": "532d29b912f87a0c296ab59b510bc58040d366488ae6669cc09a4a16313759b4",
+      "entries": 433
+    },
+    {
+      "name": "library-research-009.zip",
+      "size": 2655467,
+      "sha256": "b9afdb6f13f66f55afc00675e639644f2a158c0628d4571d9a1b0545b2795afa",
+      "entries": 243
+    },
+    {
+      "name": "library-research-010.zip",
+      "size": 475710,
+      "sha256": "e37a9824a0f97ae76d73201a3dcc738689e20a0dfa48298b8070e5da9fce270f",
+      "entries": 1
+    },
+    {
+      "name": "library-research-011.zip",
+      "size": 1913885,
+      "sha256": "ab0fd8b08d4497d7a92fc5af46b55170f367a33e314f7299e6c6dd259f9e18b0",
+      "entries": 1
+    },
+    {
+      "name": "library-research-012.zip",
+      "size": 491006,
+      "sha256": "a927f9943e1c0333db9a0d20a7b4a27c6e3d633bca0a16d3b1ffdb365ad576d4",
+      "entries": 1
+    },
+    {
+      "name": "library-research-013.zip",
+      "size": 2049843,
+      "sha256": "528233b224401e31f8be4e05819d44650de03c52197f7be51ab37b82df61e08d",
+      "entries": 1
+    },
+    {
+      "name": "library-research-014.zip",
+      "size": 1449806,
+      "sha256": "8acf0ace990c1ead5b4cd6e713cef01cf6f14d0b11cc8327c6784fd16cab72d6",
+      "entries": 2
+    },
+    {
+      "name": "library-research-015.zip",
+      "size": 953755,
+      "sha256": "3bf353e5f967f2d2cfaefc29a10d5ef71e4576855c943826e329730242436ef1",
+      "entries": 1
+    },
+    {
+      "name": "library-research-016.zip",
+      "size": 1022007,
+      "sha256": "5067555e41967d2df2c5a932534cd924f604aea7530d52eb3c8aa5c72b08c9bd",
+      "entries": 1
+    },
+    {
+      "name": "library-research-017.zip",
+      "size": 1321172,
+      "sha256": "ac2f99f323d57a69d8a65d2ae1fab56586d1786608232d3bfab4e65b19ed9c0d",
+      "entries": 1
+    },
+    {
+      "name": "library-research-018.zip",
+      "size": 1801308,
+      "sha256": "48284af3ff6f413526a4b93ae18bb3cb7995fa1fd8eb3822d2afbc97ceb94c15",
+      "entries": 1
+    },
+    {
+      "name": "library-research-019.zip",
+      "size": 1913311,
+      "sha256": "8bc4476138a690532101b681dff037d7eac730dcfd9e4a5e925bca532b3d57d0",
+      "entries": 1
+    },
+    {
+      "name": "library-research-020.zip",
+      "size": 298337,
+      "sha256": "63841291452263665d12b1d988b8567720122794cd53f49b057073a2997ca8fe",
+      "entries": 1
+    },
+    {
+      "name": "library-research-021.zip",
+      "size": 3395514,
+      "sha256": "07ed1865837baf95a5bbe04cd9970f7712c5738eb800cfe62ff1aa64efc5f44c",
+      "entries": 1
+    },
+    {
+      "name": "library-research-022.zip",
+      "size": 3903024,
+      "sha256": "510b66fe14741f5574e9e4a0133ef8df0805bed843a00a061a0f885c1a71bb32",
+      "entries": 17
+    },
+    {
+      "name": "library-research-023.zip",
+      "size": 11307,
+      "sha256": "607a0316441cc44509b9e527c8ff9bb494a708e5f5da3f5e5cb223b65eaf340e",
+      "entries": 1
+    }
+  ],
+  "transferred_files": [
+    {
+      "name": "library-research-001.zip",
+      "size": 26100,
+      "sha256": "ba46bdffbd37b0b5f9f05072283c7e568741e0767e34efddbb457096ff566869",
+      "entries": 3
+    },
+    {
+      "name": "library-research-002.zip.part-001",
+      "size": 6000000,
+      "sha256": "77cd7a5ddaeebfb8bdf5ca7756ec99a3eeb961b75ff28111ee8e4ad67f8cf92e"
+    },
+    {
+      "name": "library-research-002.zip.part-002",
+      "size": 6000000,
+      "sha256": "66c0306c8118292c4e264f0fb67d7aa62de1fe8b78f1824984c76d777626d6bd"
+    },
+    {
+      "name": "library-research-002.zip.part-003",
+      "size": 6000000,
+      "sha256": "3f1d6543231ab03a2ba4485670f851172c2a4adb02824e21ca41977d884dff31"
+    },
+    {
+      "name": "library-research-002.zip.part-004",
+      "size": 6000000,
+      "sha256": "551f32d800b0a1fcc5a79ed0c4dd33dd8614f5608095f5339c384e7bb2da8c1d"
+    },
+    {
+      "name": "library-research-002.zip.part-005",
+      "size": 6000000,
+      "sha256": "aa4573844a7f61e85e6e0891165af5f78a23c5f0543c7803d3bf305a2480bd01"
+    },
+    {
+      "name": "library-research-002.zip.part-006",
+      "size": 6000000,
+      "sha256": "fed31186de86838679211d45287cec4d836f51bdfcde4d34aabc3b7b4b65f9dd"
+    },
+    {
+      "name": "library-research-002.zip.part-007",
+      "size": 5124123,
+      "sha256": "1ce1949e38b8a86b3093d6991a004b95d1d756070727f7fad4570c8d67c40f51"
+    },
+    {
+      "name": "library-research-003.zip",
+      "size": 2974448,
+      "sha256": "692f8e4358da3b3803a31489f8daaff836bb21f4bc94dbbb8c5807893ba30657",
+      "entries": 157
+    },
+    {
+      "name": "library-research-004.zip",
+      "size": 3155436,
+      "sha256": "88f05640003623aa7149bf52a1ecda990ae217749c6fb463206d4972153112c0",
+      "entries": 220
+    },
+    {
+      "name": "library-research-005.zip",
+      "size": 3065119,
+      "sha256": "3cec38d2ff5f04e8d548e8d1052a187039d53c410555b6179cd76bb4c5657a1d",
+      "entries": 279
+    },
+    {
+      "name": "library-research-006.zip",
+      "size": 3579788,
+      "sha256": "51050e35ba0242be81c47c2c970738c8bc2d521e812ac95b07d0a645fdc5008c",
+      "entries": 205
+    },
+    {
+      "name": "library-research-007.zip",
+      "size": 3708029,
+      "sha256": "56095b9114966a5a54781fa9fae5232d6afdff7349752c19f2369072c300a181",
+      "entries": 140
+    },
+    {
+      "name": "library-research-008.zip",
+      "size": 2951683,
+      "sha256": "532d29b912f87a0c296ab59b510bc58040d366488ae6669cc09a4a16313759b4",
+      "entries": 433
+    },
+    {
+      "name": "library-research-009.zip",
+      "size": 2655467,
+      "sha256": "b9afdb6f13f66f55afc00675e639644f2a158c0628d4571d9a1b0545b2795afa",
+      "entries": 243
+    },
+    {
+      "name": "library-research-010.zip",
+      "size": 475710,
+      "sha256": "e37a9824a0f97ae76d73201a3dcc738689e20a0dfa48298b8070e5da9fce270f",
+      "entries": 1
+    },
+    {
+      "name": "library-research-011.zip",
+      "size": 1913885,
+      "sha256": "ab0fd8b08d4497d7a92fc5af46b55170f367a33e314f7299e6c6dd259f9e18b0",
+      "entries": 1
+    },
+    {
+      "name": "library-research-012.zip",
+      "size": 491006,
+      "sha256": "a927f9943e1c0333db9a0d20a7b4a27c6e3d633bca0a16d3b1ffdb365ad576d4",
+      "entries": 1
+    },
+    {
+      "name": "library-research-013.zip",
+      "size": 2049843,
+      "sha256": "528233b224401e31f8be4e05819d44650de03c52197f7be51ab37b82df61e08d",
+      "entries": 1
+    },
+    {
+      "name": "library-research-014.zip",
+      "size": 1449806,
+      "sha256": "8acf0ace990c1ead5b4cd6e713cef01cf6f14d0b11cc8327c6784fd16cab72d6",
+      "entries": 2
+    },
+    {
+      "name": "library-research-015.zip",
+      "size": 953755,
+      "sha256": "3bf353e5f967f2d2cfaefc29a10d5ef71e4576855c943826e329730242436ef1",
+      "entries": 1
+    },
+    {
+      "name": "library-research-016.zip",
+      "size": 1022007,
+      "sha256": "5067555e41967d2df2c5a932534cd924f604aea7530d52eb3c8aa5c72b08c9bd",
+      "entries": 1
+    },
+    {
+      "name": "library-research-017.zip",
+      "size": 1321172,
+      "sha256": "ac2f99f323d57a69d8a65d2ae1fab56586d1786608232d3bfab4e65b19ed9c0d",
+      "entries": 1
+    },
+    {
+      "name": "library-research-018.zip",
+      "size": 1801308,
+      "sha256": "48284af3ff6f413526a4b93ae18bb3cb7995fa1fd8eb3822d2afbc97ceb94c15",
+      "entries": 1
+    },
+    {
+      "name": "library-research-019.zip",
+      "size": 1913311,
+      "sha256": "8bc4476138a690532101b681dff037d7eac730dcfd9e4a5e925bca532b3d57d0",
+      "entries": 1
+    },
+    {
+      "name": "library-research-020.zip",
+      "size": 298337,
+      "sha256": "63841291452263665d12b1d988b8567720122794cd53f49b057073a2997ca8fe",
+      "entries": 1
+    },
+    {
+      "name": "library-research-021.zip",
+      "size": 3395514,
+      "sha256": "07ed1865837baf95a5bbe04cd9970f7712c5738eb800cfe62ff1aa64efc5f44c",
+      "entries": 1
+    },
+    {
+      "name": "library-research-022.zip",
+      "size": 3903024,
+      "sha256": "510b66fe14741f5574e9e4a0133ef8df0805bed843a00a061a0f885c1a71bb32",
+      "entries": 17
+    },
+    {
+      "name": "library-research-023.zip",
+      "size": 11307,
+      "sha256": "607a0316441cc44509b9e527c8ff9bb494a708e5f5da3f5e5cb223b65eaf340e",
+      "entries": 1
+    }
+  ]
+}
